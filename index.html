@@ -45,7 +45,7 @@ details+.by{margin-top:10px}.hero .why{font-size:16px;line-height:1.5;margin:0 0
 <div class="hero"><div>
 <img class="me" src="headshot.jpg" width="720" height="900" alt="Portrait of Emily Gupta">
 <h1>Emily Gupta</h1>
-<p>I have always wanted a career helping others, and my love for psychology has developed from that. I enjoy a mix of research, clinical work and volunteering to experience different populations. <a href="#art">My artwork</a> is also how I express myself, and it gives me another way to understand how people see, feel and communicate.</p>
+<p>I have always wanted a career helping others, and my love for both psychology and art has developed from that. I enjoy a mix of research, clinical work and volunteering to experience different populations. <a href="#art">My artwork</a> is how I express myself, and it gives me another way to understand how people see, feel and communicate.</p>
 <p>I am a junior at LMU double-majoring in Psychology and Studio Arts. I joined the <a href="https://lmuconsciousnessandcognition.github.io/">C&amp;C group</a> in January 2025 and I have particularly enjoyed designing experimental stimuli, running study sessions, and translating findings into research writing. After graduating in the spring of 2028, I plan to pursue a Ph.D. to continue exploring these questions through advanced research.</p>
 </div>
 <section aria-label="Human-AI interaction study demonstration"><h2>Semantic Categorization Task</h2>
@@ -109,25 +109,40 @@ figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:8px}
 .set{margin-top:52px;padding-top:26px;border-top:1px solid #3f7283;font-size:25px}.say2+.set{margin-top:36px}.wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:clamp(16px,2.5vw,32px);margin-top:20px}.wall figure{margin:0}@media(min-width:1000px){.five{grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}}@media(min-width:681px) and (max-width:999px){.five{grid-template-columns:repeat(6,minmax(0,1fr))}.five figure{grid-column:span 2}.five figure:nth-child(4){grid-column:2/span 2}}.wall .slot{aspect-ratio:2/3;border-color:#8fb3bd;color:#dbe9ec}.wall img,.wall video{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:4px}.wall img[src="sky-sea.jpg"]{object-position:50% 30%}.wall figcaption{color:#dbe9ec;font-size:15px;margin-top:12px}.wall .t{display:block;color:#fff;font:500 19px/1.3 Literata,Georgia,serif;margin-bottom:3px}.wall cite{font-style:italic}
 @media(max-width:680px){.wall{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+.zoom{display:block;position:relative;width:100%;padding:0;border:0;background:none;border-radius:4px;cursor:zoom-in;color:#fff}
+.zoom svg{position:absolute;inset:0;margin:auto;width:64px;height:64px;filter:drop-shadow(0 1px 6px #0008)}
+#view{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#071a21;color:#fff;overflow:hidden}
+#view::backdrop{background:#071a21}
+#view .fit{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:14px;padding:64px clamp(56px,8vw,110px) 24px;text-align:center}
+#view .pic{display:grid;place-items:center;min-height:0;cursor:zoom-out}
+#view .pic>*{max-width:100%;max-height:100%;min-height:0;object-fit:contain;border-radius:3px;cursor:default}
+#view .pic video{height:100%}
+#view .cap{font-size:16px}#view .cap .t{display:block;font:500 20px/1.3 Literata,Georgia,serif}
+#view button{position:absolute;width:48px;height:64px;padding:0;border:0;background:none;color:#fff;opacity:.7;cursor:pointer;display:grid;place-items:center}
+#view button:hover,#view button:focus-visible{opacity:1}
+#vx{top:6px;right:8px}#vp{left:4px;top:calc(50% - 32px)}#vn{right:4px;top:calc(50% - 32px)}
+@media(max-width:680px){#view .fit{padding:64px 12px 84px}#vp,#vn{top:auto!important;bottom:10px}#vp{left:calc(50% - 60px)}#vn{right:calc(50% - 60px)}}
+</style>
 <section class="band" id="art"><div class="in"><h2>My Artwork</h2>
 <p class="say2">Art and psychology both ask me to pay close attention to people: what they notice, what they feel, and what can be hard to put into words. Making art is how I express myself, and I enjoy using a variety of mediums to create for my family and friends. I hope to bring art into my career in psychology, especially with populations who may find it easier to show how they feel rather than say it. Next semester, I’m excited to take an Art Therapy class at Florence University of the Arts (FUA) and learn how making art can support people’s well-being.</p>
 <h3 class="set">Mixed Media &amp; Sculpture</h3>
-<div class="wall five"><figure><img src="surfs-up.jpg" width="740" height="1110" loading="lazy" alt="Tall outdoor sculpture of stacked blue waves with foam crests, a red surfboard and a sandy base"><figcaption><span class="t"><cite>Surf’s Up</cite>, 2026</span>Cardboard, paint, insulating foam sealant and sand, group project</figcaption></figure>
-<figure><video src="make-art.mp4" poster="make-art.jpg" width="512" height="640" controls loop muted playsinline preload="metadata" aria-label="A sculpted hand signing I love you, turning inside a pink wooden frame hung with strands of beads"></video><figcaption><span class="t"><cite>Make Art &amp; Spread Love</cite>, 2026</span>Mixed media sculpture</figcaption></figure>
-<figure><img src="grit.jpg" width="1000" height="1500" loading="lazy" alt="Purple sandpaper sculpture of a cheer megaphone with the letters LMU down the side"><figcaption><span class="t"><cite>Grit</cite>, 2026</span>Plastic cling film, clear tape and sandpaper</figcaption></figure>
-<figure><img src="tilly-and-me.jpg" width="853" height="1280" loading="lazy" alt="Small canvas on sand showing a girl and her dog made of seashells, with a sea glass tree and a lace border"><figcaption><span class="t"><cite>Tilly &amp; Me</cite>, 2026</span>Seashells, sea glass and paint</figcaption></figure>
-<figure><img src="guardian-angel.jpg" width="1000" height="1500" loading="lazy" alt="Blue clay angel with rounded wings and a halo"><figcaption><span class="t"><cite>Guardian Angel</cite>, 2024</span>Hollow clay sculpture</figcaption></figure></div>
+<div class="wall five"><figure><button class="zoom" type="button" aria-label="View full screen: Surf’s Up"><img src="surfs-up.jpg" width="740" height="1110" loading="lazy" alt="Tall outdoor sculpture of stacked blue waves with foam crests, a red surfboard and a sandy base"></button><figcaption><span class="t"><cite>Surf’s Up</cite>, 2026</span>Cardboard, paint, insulating foam sealant and sand, group project</figcaption></figure>
+<figure><button class="zoom" type="button" data-video="make-art.mp4" aria-label="Play video full screen: Make Art &amp; Spread Love"><img src="make-art.jpg" width="512" height="640" loading="lazy" alt="A sculpted hand signing I love you, turning inside a pink wooden frame hung with strands of beads"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#071a2199" stroke="#fff" stroke-width="2.5"/><path d="M26 20v24l19-12z" fill="#fff"/></svg></button><figcaption><span class="t"><cite>Make Art &amp; Spread Love</cite>, 2026</span>Wood, string, beads and plaster</figcaption></figure>
+<figure><button class="zoom" type="button" aria-label="View full screen: Grit"><img src="grit.jpg" width="1000" height="1500" loading="lazy" alt="Purple sandpaper sculpture of a cheer megaphone with the letters LMU down the side"></button><figcaption><span class="t"><cite>Grit</cite>, 2026</span>Plastic cling film, clear tape and sandpaper</figcaption></figure>
+<figure><button class="zoom" type="button" aria-label="View full screen: Tilly &amp; Me"><img src="tilly-and-me.jpg" width="853" height="1280" loading="lazy" alt="Small canvas on sand showing a girl and her dog made of seashells, with a sea glass tree and a lace border"></button><figcaption><span class="t"><cite>Tilly &amp; Me</cite>, 2026</span>Seashells, sea glass and paint</figcaption></figure>
+<figure><button class="zoom" type="button" aria-label="View full screen: Guardian Angel"><img src="guardian-angel.jpg" width="1000" height="1500" loading="lazy" alt="Blue clay angel with rounded wings and a halo"></button><figcaption><span class="t"><cite>Guardian Angel</cite>, 2024</span>Hollow clay sculpture</figcaption></figure></div>
 <h3 class="set">Digital Art</h3>
-<div class="wall"><figure><img src="sky-sea.jpg" width="731" height="1300" loading="lazy" alt="Digital collage with ocean waves and a plane above, and a sunset sky with a diver, sea turtles and coral below"><figcaption><span class="t"><cite>Sky &amp; Sea</cite>, 2026</span>Digital collage</figcaption></figure>
-<figure><img src="postcards.jpg" width="960" height="1280" loading="lazy" alt="Framed grid of photo postcards on a blue background, titled Postcards from Emily’s Sophomore Year"><figcaption><span class="t"><cite>Postcards from Emily’s Sophomore Year</cite>, 2026</span>Digital photo collage, framed print</figcaption></figure>
+<div class="wall"><figure><button class="zoom" type="button" aria-label="View full screen: Sky &amp; Sea"><img src="sky-sea.jpg" width="731" height="1300" loading="lazy" alt="Digital collage with ocean waves and a plane above, and a sunset sky with a diver, sea turtles and coral below"></button><figcaption><span class="t"><cite>Sky &amp; Sea</cite>, 2026</span>Digital collage</figcaption></figure>
+<figure><button class="zoom" type="button" aria-label="View full screen: Postcards from Emily’s Sophomore Year"><img src="postcards.jpg" width="960" height="1280" loading="lazy" alt="Framed grid of photo postcards on a blue background, titled Postcards from Emily’s Sophomore Year"></button><figcaption><span class="t"><cite>Postcards from Emily’s Sophomore Year</cite>, 2026</span>Digital photo collage, framed print</figcaption></figure>
 <figure><div class="slot">Artwork<br>goes here</div></figure></div>
 <h3 class="set">Paintings &amp; Drawings</h3>
-<div class="wall"><figure><img src="drawing-final.jpg" width="1067" height="1600" loading="lazy" alt="Amalgamation drawing of an imagined pool with a slide tower, umbrella and floats, above a hand holding a painted clay tree with a pink swing and hearts, beside a charcoal drawing of the same sculpture"><figcaption><span class="t"><cite>Drawing I Finals</cite>, 2025</span>Graphite amalgamation drawing and charcoal drawing of a painted clay sculpture</figcaption></figure>
-<figure><img src="gouache-portfolio.jpg" width="1000" height="1500" loading="lazy" alt="Eight small paintings arranged around the name Emily Gupta: a bee on a flower, wrapped candy, a beach, a plumeria, a chapel, palm trees, a house on a hill and a window with red flowers"><figcaption><span class="t"><cite>Painting Portfolio</cite>, 2026</span>Wash and gouache on paper, series of eight</figcaption></figure>
-<figure><div class="slot">Artwork<br>goes here</div></figure></div>
+<div class="wall"><figure><button class="zoom" type="button" aria-label="View full screen: Pool Day"><img src="pool-day.jpg" width="1200" height="1800" loading="lazy" alt="Drawing of an imagined pool with a tall slide tower, a unicorn float, a beach ball and an umbrella on a raised deck"></button><figcaption><span class="t"><cite>Pool Day</cite>, 2025</span>Graphite amalgamation drawing</figcaption></figure>
+<figure><button class="zoom" type="button" aria-label="View full screen: Painting Portfolio"><img src="gouache-portfolio.jpg" width="1000" height="1500" loading="lazy" alt="Eight small paintings arranged around the name Emily Gupta: a bee on a flower, wrapped candy, a beach, a plumeria, a chapel, palm trees, a house on a hill and a window with red flowers"></button><figcaption><span class="t"><cite>Painting Portfolio</cite>, 2026</span>Wash and gouache on paper, series of eight</figcaption></figure>
+<figure><button class="zoom" type="button" aria-label="View full screen: Love Tree"><img src="love-tree.jpg" width="1200" height="1800" loading="lazy" alt="Painted clay tree with a pink swing and hanging hearts, above a charcoal drawing of the same sculpture"></button><figcaption><span class="t"><cite>Love Tree</cite>, 2025</span>Painted clay sculpture and charcoal drawing</figcaption></figure></div>
 <h3 class="set">My passion started from a young age...</h3>
 <div class="wall"><figure><div class="slot">Artwork<br>goes here</div></figure>
-<figure><img src="ymca-contest.jpg" width="403" height="604" loading="lazy" alt="Emily Gupta as a young child, smiling and holding her colored New Year’s contest page"><figcaption><span class="t"><cite>Ring in the New Year</cite></span>Winning entry, YMCA New Year’s Coloring Contest</figcaption></figure>
+<figure><button class="zoom" type="button" aria-label="View full screen: Ring in the New Year"><img src="ymca-contest.jpg" width="403" height="604" loading="lazy" alt="Emily Gupta as a young child, smiling and holding her colored New Year’s contest page"></button><figcaption><span class="t"><cite>Ring in the New Year</cite></span>Winning entry, YMCA New Year’s Coloring Contest</figcaption></figure>
 <figure><div class="slot">Artwork<br>goes here</div></figure></div>
 </div></section>
 <style>
@@ -146,6 +161,8 @@ footer{background:var(--field);color:#fff}footer .in{display:flex;flex-wrap:wrap
 <div><h3>Skills</h3><ul><li>Research<small>Experimental Design &amp; Execution, Analyzing Research Findings, Data Analysis, Technical Writing &amp; Presentation</small></li><li>Technical<small>Adobe Creative Suite, Google Workspace, Microsoft Office, Canva, Basic use of R, Github</small></li><li>Soft Skills<small>Leadership, Public Speaking, Event Coordination, Team Collaboration</small></li></ul></div>
 <div><h3>Certifications</h3><ul><li>CPR/AED Certified<small>American Red Cross</small></li><li>Social &amp; Behavioral Research<small>Basic/Refresher | CITI Program</small></li></ul></div></div></div></section>
 </main>
+<dialog id="view" aria-label="Artwork, full screen"><div class="fit"><div class="pic" id="vpic"></div><div class="cap" id="vcap" aria-live="polite"></div></div><button id="vp" type="button" aria-label="Previous artwork"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button id="vn" type="button" aria-label="Next artwork"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button id="vx" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></dialog>
+
 <footer class="band" id="contact"><div class="in"><span>Emily Gupta, Loyola Marymount University</span><span>Email me at <a href="mailto:emilydgupta@gmail.com">emilydgupta@gmail.com</a></span></div></footer>
 
 <script>{
@@ -172,5 +189,17 @@ go[0].onclick=()=>{
 go[1].onclick=()=>{part=(part+4)%12;G=[R,P].map(a=>a.slice(part,part+4));$('gu').textContent=G[0].join(', ');$('gd').textContent=G[1].join(', ');s.textContent='';say.textContent='New words. Learn the two groups, then run a trial.'};
 ans.forEach((b,k)=>{b.onpointerdown=()=>answer(k);b.onclick=()=>answer(k)});
 addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key.toLowerCase();if(k==='r')answer(0);if(k==='p')answer(1)});
+}</script>
+<script>{
+const v=document.getElementById('view'),pic=document.getElementById('vpic'),cap=document.getElementById('vcap'),all=[...document.querySelectorAll('.zoom')];let at=0;
+const put=i=>{at=(i+all.length)%all.length;const b=all[at],im=b.querySelector('img');let m;
+  if(b.dataset.video){m=document.createElement('video');Object.assign(m,{src:b.dataset.video,poster:im.src,controls:true,loop:true,muted:true,playsInline:true});m.setAttribute('aria-label',im.alt)}
+  else{m=new Image();m.src=im.src;m.alt=im.alt}
+  pic.replaceChildren(m);cap.replaceChildren(...b.parentElement.querySelector('figcaption').cloneNode(true).childNodes);if(b.dataset.video)m.play().catch(()=>{})};
+all.forEach((b,i)=>b.onclick=()=>{put(i);v.showModal();document.documentElement.style.overflow='hidden'});
+document.getElementById('vp').onclick=()=>put(at-1);document.getElementById('vn').onclick=()=>put(at+1);document.getElementById('vx').onclick=()=>v.close();
+pic.onclick=e=>{if(e.target===pic)v.close()};
+v.addEventListener('close',()=>{pic.replaceChildren();document.documentElement.style.overflow='';all[at].focus({preventScroll:true});all[at].scrollIntoView({block:'nearest'})});
+v.addEventListener('keydown',e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowLeft')put(at-1);if(e.key==='ArrowRight')put(at+1)});
 }</script>
 </body></html>
