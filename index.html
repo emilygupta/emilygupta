@@ -17,7 +17,10 @@ p{margin:0;max-width:66ch}
 .band{padding:clamp(44px,6vw,80px) max(5vw,20px)}.in{max-width:1160px;margin:auto}
 a:focus-visible,button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-[data-panel=art] .hero .me{width:min(100%,264px)}@media(min-width:901px){[data-panel=art] .hero{align-items:stretch}[data-panel=art] .hero>section{display:flex;flex-direction:column}[data-panel=art] .frame{flex:1 1 auto;height:auto;min-height:420px}[data-panel=art] .frame img{position:absolute;inset:14px;width:calc(100% - 28px);height:calc(100% - 28px)}}@media(max-width:900px){[data-panel=art] .hero{grid-template-columns:minmax(0,1fr)}}#fnext,#fprev{height:48px;min-height:0}</style></head><body>
+[data-panel=art] .hero .me{width:min(100%,264px)}@media(min-width:901px){[data-panel=art] .hero{align-items:stretch}[data-panel=art] .hero>section{display:flex;flex-direction:column}[data-panel=art] .frame{flex:1 1 auto;height:auto;min-height:420px}[data-panel=art] .frame img{position:absolute;inset:14px;width:calc(100% - 28px);height:calc(100% - 28px)}}@media(max-width:900px){[data-panel=art] .hero{grid-template-columns:minmax(0,1fr)}}#fnext,#fprev{height:48px;min-height:0}.fade-ready .fade-section{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.fade-ready .fade-section.is-visible{opacity:1;transform:none}
+@media(max-width:480px){.top .tabs a{min-width:0;padding:0 10px;font-size:17px}.tabs a:first-child{flex:1 1 auto;white-space:nowrap}.tabs a:last-child{flex:1 1 auto;white-space:nowrap}}@media(max-width:370px){.top .tabs a{font-size:14px;padding:0 6px}}
+@media(prefers-reduced-motion:reduce){.fade-ready .fade-section{opacity:1;transform:none;transition:none}}@media print{.fade-ready .fade-section{opacity:1;transform:none}}
+</style></head><body>
 
 <style>
 [hidden]{display:none!important}
@@ -46,7 +49,7 @@ details+.by{margin-top:10px}.hero .why{font-size:16px;line-height:1.5;margin:0 0
 @media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}.ctl{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ctl .ans{min-height:58px}.ctl .wide{grid-column:1/-1}}
 </style>
 <header class="top"><div class="in">
-<nav aria-label="Main"><b>Emily Gupta</b><div class="tabs"><a href="#psychology" data-tab="psychology" aria-current="page">Psychology</a><a href="#art" data-tab="art">Art</a></div></nav>
+<nav aria-label="Main"><b>Emily Gupta</b><div class="tabs"><a href="#psychology" data-tab="psychology" aria-current="page">Psychological Science</a><a href="#art" data-tab="art">Studio Arts</a></div></nav>
 <nav class="links" data-for="psychology" aria-label="Psychology sections"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education &amp; Honors</a><a href="#contact">Contact</a></nav>
 <nav class="links" data-for="art" aria-label="Art sections" hidden><a href="#digital-art">Digital Art</a><a href="#mixed-media">Mixed Media &amp; Sculpture</a><a href="#paintings">Paintings &amp; Drawings</a><a href="#cause">Art for a Cause</a><a href="#early-work">Early Work</a><a href="#contact">Contact</a></nav>
 </div></header>
@@ -237,11 +240,20 @@ const feature=i=>{cur=(i+recent)%recent;const b=all[cur],im=b.querySelector('img
 feature(0);feat.onclick=()=>show(cur,feat);document.getElementById('fnext').onclick=()=>feature(cur+1);document.getElementById('fprev').onclick=()=>feature(cur-1);
 v.addEventListener('keydown',e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowLeft')put(at-1);if(e.key==='ArrowRight')put(at+1)});
 }</script>
+<script>
+/* Fade each section in as it scrolls into view, at every change of background color. */
+if('IntersectionObserver' in window){
+const seen=es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);end.unobserve(e.target)}});
+const io=new IntersectionObserver(seen,{rootMargin:'0px 0px -90px 0px'}),end=new IntersectionObserver(seen,{threshold:.1});
+document.documentElement.classList.add('fade-ready');
+document.querySelectorAll('.panel>section:not(.intro)').forEach(s=>{s.classList.add('fade-section');io.observe(s)});
+const foot=document.querySelector('footer.band');foot.classList.add('fade-section');end.observe(foot);
+}</script>
 <script>{
 const panels=[...document.querySelectorAll('[data-panel]')],subs=[...document.querySelectorAll('[data-for]')],tabs=[...document.querySelectorAll('.tabs a')],cross=document.getElementById('cross');
 const open=n=>{panels.forEach(p=>{const on=p.dataset.panel===n;if(!on)p.querySelectorAll('video').forEach(v=>v.pause());p.hidden=!on});subs.forEach(s=>s.hidden=s.dataset.for!==n);
   tabs.forEach(a=>a.dataset.tab===n?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  cross.href=n==='art'?'#psychology':'#art';cross.textContent=n==='art'?'See my psychology work':'See my artwork'};
+  cross.href=n==='art'?'#psychology':'#art';cross.textContent=n==='art'?'See my Psychological Science work':'See my artwork'};
 const route=()=>{const id=location.hash.slice(1),el=id&&document.getElementById(id);
   if(id==='art'||id==='psychology'){open(id);scrollTo({top:0,behavior:'instant'});return}
   const p=el&&el.closest('[data-panel]');if(p&&p.hidden)open(p.dataset.panel);if(el)el.scrollIntoView()};
